@@ -1,1 +1,177 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+	--app-background: #f4f5fa;
+	--app-surface: #ffffff;
+	--app-border: #e8e9f3;
+	--app-text: #1a1d29;
+	--app-muted: #6b7280;
+	--app-primary: #4f5fe8;
+	--app-primary-tint: #eef0fd;
+	--app-blue: #3b82f6;
+	--app-green: #22a366;
+	--app-purple: #8b5cf6;
+	--app-teal: #14b8a6;
+	--app-amber: #f5a623;
+
+	--bs-primary: var(--app-primary);
+	--bs-primary-rgb: 79, 95, 232;
+	--bs-success: var(--app-green);
+	--bs-success-rgb: 34, 163, 102;
+	--bs-warning: var(--app-amber);
+	--bs-warning-rgb: 245, 166, 35;
+	--bs-info: var(--app-teal);
+	--bs-info-rgb: 20, 184, 166;
+	--bs-body-bg: var(--app-background);
+	--bs-body-color: var(--app-text);
+	--bs-border-color: var(--app-border);
+}
+
+body {
+	background: var(--app-background);
+	color: var(--app-text);
+}
+
+.card {
+	border-color: var(--app-border) !important;
+	box-shadow: 0 8px 24px rgba(26, 29, 41, 0.04);
+}
+
+.theme-card {
+	background: var(--app-surface);
+	border: 1px solid var(--app-border) !important;
+}
+
+.theme-card-header {
+	background: var(--app-primary) !important;
+	color: #ffffff !important;
+}
+
+.theme-card-header h5,
+.theme-card-header .form-label {
+	color: #ffffff;
+}
+
+.theme-action-primary {
+	background: var(--app-primary);
+	border-color: var(--app-primary);
+	color: #ffffff;
+}
+
+.theme-action-primary:hover {
+	background: #3f4fd1;
+	border-color: #3f4fd1;
+	color: #ffffff;
+}
+
+.theme-action-secondary {
+	background: var(--app-text);
+	border-color: var(--app-text);
+	color: #ffffff;
+}
+
+.theme-action-secondary:hover {
+	background: #303442;
+	border-color: #303442;
+	color: #ffffff;
+}
+
+.theme-action-follow-up {
+	background: var(--app-amber);
+	border-color: var(--app-amber);
+	color: var(--app-text);
+}
+
+.theme-status {
+	border-radius: 999px;
+	font-weight: 700;
+	padding: 0.25rem 0.6rem;
+}
+
+.theme-status-current { background: #dce9fb; color: var(--app-blue); }
+.theme-status-follow-up { background: #fff0d2; color: #a56800; }
+.theme-status-closed { background: #dff3e6; color: var(--app-green); }
+
+.card-header.bg-primary {
+	background: var(--app-primary) !important;
+	color: #ffffff !important;
+}
+
+.table {
+	--bs-table-color: var(--app-text);
+	--bs-table-border-color: var(--app-border);
+}
+
+.table-light {
+	--bs-table-bg: var(--app-primary-tint);
+	--bs-table-color: var(--app-text);
+}
+
+.btn-primary {
+	--bs-btn-bg: var(--app-primary);
+	--bs-btn-border-color: var(--app-primary);
+	--bs-btn-hover-bg: #3f4fd1;
+	--bs-btn-hover-border-color: #3f4fd1;
+	--bs-btn-active-bg: #3948bf;
+	--bs-btn-active-border-color: #3948bf;
+}
+
+.btn-success {
+	--bs-btn-bg: var(--app-green);
+	--bs-btn-border-color: var(--app-green);
+	--bs-btn-hover-bg: #1b8754;
+	--bs-btn-hover-border-color: #1b8754;
+}
+
+.btn-warning {
+	--bs-btn-color: #1a1d29;
+	--bs-btn-bg: var(--app-amber);
+	--bs-btn-border-color: var(--app-amber);
+	--bs-btn-hover-bg: #d98f12;
+	--bs-btn-hover-border-color: #d98f12;
+}
+
+.btn-dark,
+.badge.bg-dark {
+	--bs-btn-bg: var(--app-text);
+	--bs-btn-border-color: var(--app-text);
+	background-color: var(--app-text) !important;
+	border-color: var(--app-text) !important;
+}
+
+.text-primary,
+a {
+	color: var(--app-primary) !important;
+}
+
+.bg-primary {
+	background-color: var(--app-primary) !important;
+}
+
+.bg-success {
+	background-color: var(--app-green) !important;
+}
+
+.bg-warning {
+	background-color: var(--app-amber) !important;
+}
+
+.bg-info {
+	background-color: var(--app-teal) !important;
+}
+
+.stat-chip {
+	align-items: center;
+	border-radius: 10px;
+	display: inline-flex;
+	height: 40px;
+	justify-content: center;
+	width: 40px;
+}
+
+.stat-chip-patients { background: #dce9fb; color: var(--app-blue); }
+.stat-chip-medicines { background: #dff3e6; color: var(--app-green); }
+.stat-chip-doctors { background: #eae1fb; color: var(--app-purple); }
+.stat-chip-visits { background: #d9f0f2; color: var(--app-teal); }
+
+.status-current { color: var(--app-blue); }
+.status-follow-up { color: var(--app-amber); }
+.status-closed { color: var(--app-green); }

@@ -1,7 +1,7 @@
 .login-page {
   min-height: 100vh;
-  background: #f9fafb;
-  color: #111827;
+  background: #f4f5fa;
+  color: #1a1d29;
 }
 
 .login-shell {
@@ -11,7 +11,7 @@
 .login-brand-panel {
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(29, 78, 216, 0.96), rgba(16, 185, 129, 0.9)),
+    linear-gradient(135deg, rgba(79, 95, 232, 0.96), rgba(20, 184, 166, 0.9)),
     url("https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1400&q=80")
       center/cover;
   color: #ffffff;
@@ -85,7 +85,7 @@
 
 .login-form-panel {
   align-items: center;
-  background: #f9fafb;
+  background: #f4f5fa;
   display: flex;
   justify-content: center;
   min-height: 100vh;
@@ -94,7 +94,7 @@
 
 .login-card {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #e8e9f3;
   border-radius: 8px;
   box-shadow: 0 24px 70px rgba(17, 24, 39, 0.08);
   max-width: 460px;
@@ -104,7 +104,7 @@
 
 .mobile-brand {
   align-items: center;
-  color: #111827;
+  color: #1a1d29;
   display: flex;
   font-weight: 800;
   gap: 10px;
@@ -113,7 +113,7 @@
 
 .brand-mark {
   align-items: center;
-  background: #1d4ed8;
+  background: #4f5fe8;
   border-radius: 8px;
   color: #ffffff;
   display: inline-flex;
@@ -132,7 +132,7 @@
 }
 
 .login-header h2 {
-  color: #111827;
+  color: #1a1d29;
   font-size: 2rem;
   font-weight: 800;
   margin-bottom: 8px;
@@ -144,23 +144,23 @@
 }
 
 .form-label {
-  color: #111827;
+  color: #1a1d29;
   font-size: 0.9rem;
   font-weight: 700;
   margin-bottom: 8px;
 }
 
 .form-control {
-  border: 1px solid #d1d5db;
+  border: 1px solid #e8e9f3;
   border-radius: 8px;
-  color: #111827;
+  color: #1a1d29;
   min-height: 48px;
   padding: 11px 14px;
 }
 
 .form-control:focus {
-  border-color: #1d4ed8;
-  box-shadow: 0 0 0 0.22rem rgba(29, 78, 216, 0.14);
+  border-color: #4f5fe8;
+  box-shadow: 0 0 0 0.22rem rgba(79, 95, 232, 0.14);
 }
 
 .form-options {
@@ -182,13 +182,13 @@
 }
 
 .form-check-input:checked {
-  background-color: #10b981;
-  border-color: #10b981;
+  background-color: #22a366;
+  border-color: #22a366;
 }
 
 .form-options a,
 .support-note a {
-  color: #1d4ed8;
+  color: #4f5fe8;
   font-weight: 700;
   text-decoration: none;
 }
@@ -199,7 +199,7 @@
 }
 
 .login-button {
-  background: #1d4ed8;
+  background: #4f5fe8;
   border: 0;
   border-radius: 8px;
   font-weight: 800;
@@ -208,11 +208,11 @@
 
 .login-button:hover,
 .login-button:focus {
-  background: #1e40af;
+  background: #3f4fd1;
 }
 
 .support-note {
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #e8e9f3;
   color: #6b7280;
   margin-top: 28px;
   padding-top: 24px;

@@ -1,6 +1,6 @@
 import { NgClass } from '@angular/common';
 import { Component, inject } from '@angular/core';
-import { Router, RouterLink, RouterOutlet } from '@angular/router'; 
+import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router'; 
 import { LoginUserModel } from '../../core/models/interfaces/User.Model';
 import { UserService } from '../../core/services/user-service';
 import { MenuConstant } from '../../core/constant/Menu.Constant';
@@ -8,7 +8,7 @@ import { MasterService } from '../../core/services/master-service';
 
 @Component({
   selector: 'app-layout',
-  imports: [NgClass, RouterOutlet, RouterLink, ],
+  imports: [NgClass, RouterOutlet, RouterLink, RouterLinkActive],
   templateUrl: './layout.html',
   styleUrl: './layout.css',
 })

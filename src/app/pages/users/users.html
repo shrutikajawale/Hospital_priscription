@@ -17,12 +17,12 @@
                     <button class="btn btn-sm btn-secondary" (click)="onReset()">Reset</button>
                 </div>
             </div>
-            <div class="card border-primary">
-                <div class="card-header bg-primary text-dark">
+            <div class="card theme-card">
+                <div class="card-header theme-card-header">
                     <div class="d-flex justify-content-between align-items-center">
                         <h5 class="mb-0">User List</h5>
 
-                        <button class="btn btn-dark btn-sm"  appHideForRec (click)="toggleFormVisibility()">
+                        <button class="btn theme-action-secondary btn-sm"  appHideForRec (click)="toggleFormVisibility()">
                             <i class="bi bi-plus-circle"></i> Add User
                         </button>
                     </div>
@@ -83,13 +83,13 @@
         @if (isFormOpen == true) {
         <div class="col-lg-4">
 
-            <div class="card border-primary">
+            <div class="card theme-card">
 
-                <div class="card-header bg-primary text-dark">
+                <div class="card-header theme-card-header">
                     <div class="d-flex justify-content-between align-items-center">
                         <h5 class="mb-0">User Details</h5>
 
-                        <button class="btn btn-dark btn-sm" (click)="toggleFormVisibility()">
+                        <button class="btn theme-action-secondary btn-sm" (click)="toggleFormVisibility()">
                             <i class="bi bi-x-circle"></i> Close
                         </button>
                     </div>
@@ -167,7 +167,7 @@
                                 Reset
                             </button>
 
-                            <button type="button" (click)="onSaveUser()" class="btn btn-warning">
+                            <button type="button" (click)="onSaveUser()" class="btn theme-action-follow-up">
                                 Save User
                             </button>
                         </div>

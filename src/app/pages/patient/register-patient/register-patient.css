@@ -1,7 +1,7 @@
 .register-wrapper {
   min-height: 100vh;
   padding: 24px;
-  background: linear-gradient(135deg, #f2f8ff 0%, #e6f1ff 100%);
+  background: #f4f5fa;
   font-family: Arial, sans-serif;
   display: flex;
   flex-direction: column;
@@ -9,7 +9,7 @@
 }
 
 .banner {
-  background: linear-gradient(90deg, #0f4c81 0%, #1f7ed4 100%);
+  background: linear-gradient(90deg, #4f5fe8 0%, #14b8a6 100%);
   color: #fff;
   border-radius: 18px;
   padding: 24px 28px;
@@ -57,8 +57,9 @@
 }
 
 .form-card {
-  background: #fff;
-  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e8e9f3;
+  border-radius: 8px;
   padding: 28px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
   max-width: 700px;
@@ -68,7 +69,7 @@
 
 .form-card h3 {
   margin: 0 0 6px;
-  color: #0f4c81;
+  color: #1a1d29;
   font-size: 24px;
 }
 
@@ -91,13 +92,13 @@
 
 label {
   font-weight: 600;
-  color: #344054;
+  color: #1a1d29;
 }
 
 input,
 select,
 textarea {
-  border: 1px solid #d0d5dd;
+  border: 1px solid #e8e9f3;
   border-radius: 10px;
   padding: 12px 14px;
   font-size: 14px;
@@ -108,11 +109,11 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  border-color: #1f7ed4;
+  border-color: #4f5fe8;
 }
 
 button {
-  background: #1f7ed4;
+  background: #4f5fe8;
   color: #fff;
   border: none;
   border-radius: 10px;
@@ -124,7 +125,7 @@ button {
 }
 
 button:hover {
-  background: #1762b0;
+  background: #3f4fd1;
 }
 
 @media (max-width: 600px) {

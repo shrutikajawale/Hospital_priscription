@@ -1,11 +1,11 @@
 <div class="container-fluid">
   <div class="row">
     <div [class]="isFormOpen ? 'col-8' : 'col-12'">
-      <div class="card border-primary">
-        <div class="card-header bg-primary text-dark">
+      <div class="card theme-card">
+        <div class="card-header theme-card-header">
           <div class="d-flex justify-content-between align-items-center">
             <h5 class="mb-0">Visit List</h5>
-            <button class="btn btn-dark btn-sm"  appHideShowBtn (click)="toggleFormVisibility()">Add Visit</button>
+            <button class="btn theme-action-secondary btn-sm"  appHideShowBtn (click)="toggleFormVisibility()">Add Visit</button>
           </div>
         </div>
         <div class="card-body">
@@ -32,7 +32,7 @@
                   <td>{{item.symptoms}}</td>
                   <td>{{item.diagnosis}}</td>
                   <td>
-                    <button class="btn btn-sm btn-warning" (click)="openPatient(item.patientId)"  >Open</button>
+                    <button class="btn theme-action-follow-up btn-sm" (click)="openPatient(item.patientId)"  >Open</button>
                     <button class="btn btn-sm btn-success" (click)="onEditVisit(item)">Edit</button>
                     <button class="btn btn-sm btn-danger mx-2" (click)="onDeleteVisit(item)">Delete</button>
                   </td>
@@ -51,11 +51,11 @@
 
     @if (isFormOpen) {
     <div class="col-4">
-      <div class="card border-primary">
-        <div class="card-header bg-primary text-dark">
+      <div class="card theme-card">
+        <div class="card-header theme-card-header">
           <div class="d-flex justify-content-between align-items-center">
             <h5 class="mb-0">Visit Details</h5>
-            <button class="btn btn-dark btn-sm" (click)="toggleFormVisibility()">Close</button>
+            <button class="btn theme-action-secondary btn-sm" (click)="toggleFormVisibility()">Close</button>
           </div>
         </div>
         <div class="card-body">
@@ -112,7 +112,7 @@
 
             <div class="d-flex justify-content-end gap-2">
               <button type="button" class="btn btn-secondary" (click)="onReset()">Reset</button>
-              <button type="button" class="btn btn-warning" (click)="onSaveVisit()">
+              <button type="button" class="btn theme-action-follow-up" (click)="onSaveVisit()">
                 {{selectedVisitId === 0 ? 'Save Visit' : 'Update Visit'}}
               </button>
             </div>

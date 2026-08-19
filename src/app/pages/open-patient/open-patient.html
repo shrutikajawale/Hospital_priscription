@@ -1,11 +1,11 @@
 <div class="container-fluid">
   <div class="row g-3">
     <div class="col-12">
-      <div class="card border-primary">
-        <div class="card-header bg-primary text-dark">
+      <div class="card theme-card">
+        <div class="card-header theme-card-header">
           <div class="d-flex justify-content-between align-items-center">
             <h5 class="mb-0">Open Patient</h5>
-            <button class="btn btn-dark btn-sm">Back</button>
+            <button class="btn theme-action-secondary btn-sm">Back</button>
           </div>
         </div>
         <div class="card-body">
@@ -32,11 +32,11 @@
     </div>
 
     <div class="col-lg-4">
-      <div class="card border-primary h-100">
-        <div class="card-header bg-primary text-dark">
+      <div class="card theme-card h-100">
+        <div class="card-header theme-card-header">
           <div class="d-flex justify-content-between align-items-center">
             <h5 class="mb-0">Visit History</h5>
-            <span class="badge bg-dark">{{visitList().length}} Visits</span>
+            <span class="theme-status theme-status-current">{{visitList().length}} Visits</span>
           </div>
         </div>
         <div class="card-body">
@@ -48,7 +48,7 @@
               class="list-group-item list-group-item-action">
               <div class="d-flex w-100 justify-content-between">
                 <h6 class="mb-1">14 Jul 2026</h6>
-                <small>{{item.visitStatus}}</small>
+                <small [ngClass]="{'status-current': item.visitStatus === 'Current', 'status-follow-up': item.visitStatus === 'FollowUp', 'status-closed': item.visitStatus === 'Closed'}">{{item.visitStatus}}</small>
               </div>
               <p class="mb-1">{{item.symptoms}}</p>
               <small>Diagnosis: {{item.diagnosis}}</small>
@@ -64,8 +64,8 @@
     <div class="col-lg-8">
       <div class="row g-3">
         <div class="col-12">
-          <div class="card border-primary">
-            <div class="card-header bg-primary text-dark">
+          <div class="card theme-card">
+            <div class="card-header theme-card-header">
               <div class="row">
                 <div class="col-6">
                       <h5 class="mb-0">Selected Visit Details</h5>
@@ -105,11 +105,11 @@
         </div>
 
         <div class="col-12">
-          <div class="card border-primary">
-            <div class="card-header bg-primary text-dark">
+          <div class="card theme-card">
+            <div class="card-header theme-card-header">
               <div class="d-flex justify-content-between align-items-center">
                 <h5 class="mb-0">Prescriptions For This Visit</h5>
-                <span class="badge bg-dark"> {{selectedVisit?.prescriptionItems.length}} Medicines</span>
+                <span class="theme-status theme-status-follow-up"> {{selectedVisit?.prescriptionItems.length}} Medicines</span>
               </div>
             </div>
             <div class="card-body">
@@ -167,8 +167,8 @@
         </div>
         @if (selectedVisit?.visitStatus !== "Closed") {
            <div class="col-12">
-          <div class="card border-primary">
-            <div class="card-header bg-primary text-dark">
+          <div class="card theme-card">
+            <div class="card-header theme-card-header">
               <h5 class="mb-0">Add Prescription For Current Visit</h5>
             </div>
             <div class="card-body">
@@ -211,7 +211,7 @@
 
                 <div class="d-flex justify-content-end gap-2">
                   <button type="reset" class="btn btn-secondary">Reset</button>
-                  <button type="button" class="btn btn-warning" (click)="onSave()">Add Prescription</button>
+                  <button type="button" class="btn theme-action-follow-up" (click)="onSave()">Add Prescription</button>
                 </div>
               </form>
             </div>
